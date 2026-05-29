@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+@import './fonts.css';
+
+@theme {
+  --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply font-sans antialiased;
+}
